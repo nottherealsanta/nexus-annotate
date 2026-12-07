@@ -10,3 +10,16 @@ of its longer side, so a stroke looks the same at any preview size.
 - `tile` paints part of a stroke at display size. The TUI sends these to Ghostty
   while the pointer moves, because resending the whole image is too slow. The
   pieces join to the same path that `flatten` draws.
+
+```sh
+cargo test
+cargo clippy --all-targets -- -D warnings
+cargo fmt --check
+```
+
+## Part of Nexus
+
+This crate is a component composed by
+[Nexus Prime](https://github.com/nottherealsanta/nexus), which includes it as a
+submodule and wires it into the TUI, Rune and NSH clients. It builds and tests
+standalone with the commands above.

@@ -4,6 +4,7 @@ version = "0.10.0"
 edition = "2021"
 description = "Shared image annotation for Nexus clients: stroke geometry, live tiles and flattening"
 license = "UNLICENSED"
+repository = "https://github.com/nottherealsanta/nexus-annotate"
 publish = false
 rust-version = "1.85"
 
